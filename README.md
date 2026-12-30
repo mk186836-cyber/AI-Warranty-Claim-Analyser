@@ -87,13 +87,18 @@ The evaluation compares extracted values with `data/ground_truth.json` for 10 fi
 
 Edge cases (blurry, tilted, missing fields, non-invoice image) can be created with `python make_edge_cases.py` and uploaded to check that the app handles them without crashing.
 
-## Team Member Details
-S.NO.       Name of Members        SIC ID                     Email ID                            Role                      Skills
- 1          Mandeep Kaur           SIC202608864               mk186836@gmail.com                  Team Leader               Python
- 2          Karishma               SIC202608871               karishmasingla270@gmail.com         Data Lead                 Python
- 3          Kiran                  SIC202608851               kvashist704@gmail.com               Model Builder             Python
- 4          Palak                  SIC202608774               palakmittal636@gmail.com            Research and Testing      Python
- 5          Tarun                  SIC202607646               tarunbirla@gmail.com                Presentation and Demo     HTML and CSS
+## 👥 Team Member Details
+
+| S.No. | Name | Role | Skills |
+|---|---|---|---|
+| 1 | Mandeep Kaur | Team Leader | Python |
+| 2 | Karishma Singla | Data Lead | Python |
+| 3 | Kiran | Model Builder | Python |
+| 4 | Palak Mittal | Research and Testing | Python |
+| 5 | Tarun | Presentation and Demo | HTML, CSS |
+
+
+
  
 ## Limitations
 
